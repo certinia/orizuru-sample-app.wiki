@@ -1,5 +1,3 @@
-## Getting Started
-
 ### Deploying to Heroku
 
 Deploy the Heroku components of the app using the button below.
