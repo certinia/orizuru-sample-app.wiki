@@ -1,0 +1,1 @@
+![Architecture](https://github.com/financialforcedev/orizuru-sample-app/blob/master/docs/readme/Architecture.gif)
