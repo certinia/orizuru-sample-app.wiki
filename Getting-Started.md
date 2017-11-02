@@ -86,3 +86,21 @@ The policies of the Connected app also need to be changed. This can be done by f
 1. Select `Orizuru` then `Edit Policies`.
 1. In the `OAuth policies` section, update the `Permitted Users` to `Admin approved users are pre-authorized`.
 1. Select `Save`.
+
+
+### Update Google Maps API Key
+The application requires a google maps Embed API Key to display embedded maps on the Route object page. 
+
+To retrieve an API key:
+1. Go to `https://developers.google.com/maps/documentation/embed/get-api-key`
+1. Select `GET A KEY`
+
+Save this key for later. 
+
+To update this:
+1. Go to `Set up`.
+1. Select `Custom code` > `Custom setting`.
+1. Select `Manage` on `Orizuru Settings`.
+1. Select `New` in the listview.
+1. Select a profile and enter your Google maps API key.
+
