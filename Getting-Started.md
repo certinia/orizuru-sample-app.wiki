@@ -103,4 +103,5 @@ To update this:
 1. Select `Manage` on `Orizuru Settings`.
 1. Select `New` in the listview.
 1. Select a profile and enter your Google maps API key.
+1. Select `Save`
 
